@@ -1,0 +1,28 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(20, 60px);
+  gap: 2px;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid #fff;
+}
+
+.open {
+  background: green;
+}
+
+.warning {
+  background: orange;
+}
+
+.closed {
+  background: red;
+}

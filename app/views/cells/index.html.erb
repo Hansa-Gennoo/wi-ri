@@ -1,0 +1,16 @@
+<div class="grid-container">
+  <% (1..10).each do |row| %>
+    <% ("A".."T").each do |col| %>
+      <% cell = @cells.find_by(row: row, column: col) %>
+
+      <div class="cell <%= cell&.status %>"
+           data-id="<%= cell&.id %>">
+        <%= cell&.status_before_type_cast %>
+
+        <% if cell&.notified %>
+          🔒
+        <% end %>
+      </div>
+    <% end %>
+  <% end %>
+</div>
